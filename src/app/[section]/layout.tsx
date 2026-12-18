@@ -5,7 +5,7 @@ import Sidebar from "../../components/sidebar"
 import { getDocumentCategories } from "../../lib/contentful"
 import { isSection, sections } from "../../lib/sections"
 
-export const revalidate = 3600
+export const dynamicParams = false
 
 export function generateStaticParams() {
   return Object.keys(sections).map(section => ({ section }))

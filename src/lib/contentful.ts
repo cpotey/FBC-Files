@@ -108,7 +108,7 @@ const fetchDocuments = unstable_cache(
       )
   },
   ["contentful-documents"],
-  { revalidate: 3600 }
+  { revalidate: false }
 )
 
 export async function getDocuments(section: string): Promise<ContentDocument[]> {

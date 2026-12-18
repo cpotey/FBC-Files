@@ -14,23 +14,21 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
     "lint": "biome lint src/app src/components src/lib",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@contentful/rich-text-react-renderer": "^16.2.2",
-    "@contentful/rich-text-types": "^17.2.7",
-    "contentful": "^11.12.10",
-    "next": "^16.4.0",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "@contentful/rich-text-react-renderer": "^16.3.0",
+    "@contentful/rich-text-types": "^17.3.0",
+    "contentful": "^11.12.11",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@netlify/plugin-nextjs": "^5.16.2",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
-    "typescript": "^7.0.2"
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
   }
 }

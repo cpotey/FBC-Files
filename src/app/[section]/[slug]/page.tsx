@@ -11,7 +11,7 @@ type DocumentPageProps = {
   params: Promise<{ section: string; slug: string }>
 }
 
-export const revalidate = 3600
+export const dynamicParams = false
 
 export async function generateStaticParams({
   params,
