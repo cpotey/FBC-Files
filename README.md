@@ -27,7 +27,8 @@ The development site runs at http://localhost:3000.
 npm run lint
 npm run typecheck
 npm run build
-npm start
 ```
 
-Contentful-backed routes are statically generated and revalidated hourly.
+The site is fully static (`output: "export"`). `npm run build` writes it to
+`out/`, which Netlify serves directly. Content changes in Contentful appear
+after the next deploy.
